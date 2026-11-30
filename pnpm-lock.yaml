@@ -438,8 +438,8 @@ importers:
         specifier: ^1.65.1
         version: 1.65.1
       '@podman-desktop/tests-playwright':
-        specifier: 1.30.7
-        version: 1.30.7
+        specifier: 1.31.0
+        version: 1.31.0
       '@types/node':
         specifier: ^24
         version: 24.19.2
@@ -807,8 +807,8 @@ packages:
   '@podman-desktop/grype-extension-api@0.1.0-next.202604011405-f6be4bb':
     resolution: {integrity: sha512-xQsDP8zDUCwjg7TFA/ZYqmS4pwA3lHKNRq7b01lBWaFwYokXRZCdN5+bvIt/Mxt58/wHzFN8ja+drXRHOk3kAw==}
 
-  '@podman-desktop/tests-playwright@1.30.7':
-    resolution: {integrity: sha512-VUSangdBV6p2iOumBDPyeoS8ONVi6ps85BtK2kXRqbqqGeUKT0pzxMkFkdsE9VaiYOusww9jK+jJYEBlNOzEOg==}
+  '@podman-desktop/tests-playwright@1.31.0':
+    resolution: {integrity: sha512-HdIN0PBtWXZ1lrLWf6fhNrxbfEUk2FHfLTmFo+bKpkJQJzhKp/PDRCs1ANb5d4Ipho2hERaXwRVYsjF1Ozrj7w==}
 
   '@podman-desktop/ui-svelte@1.30.7':
     resolution: {integrity: sha512-TjL6PtXUoqFbWuzr31LGxwkuR1xyUIx89EyO+K5D3tD2PNpSb3mNZ1HaWtnnkOQaua0ZhI8KXxrUwtMNxP1LIQ==}
@@ -4087,7 +4087,7 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@podman-desktop/tests-playwright@1.30.7': {}
+  '@podman-desktop/tests-playwright@1.31.0': {}
 
   '@podman-desktop/ui-svelte@1.30.7(svelte-fa@4.0.4(svelte@5.59.2(@typescript-eslint/types@8.72.0)))(svelte@5.59.2(@typescript-eslint/types@8.72.0))':
     dependencies:
