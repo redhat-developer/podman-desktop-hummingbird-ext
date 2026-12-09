@@ -18,7 +18,7 @@
 
 import { ContainerModule } from 'inversify';
 import { DialogService } from '/@/services/dialog-service';
-import { StartupSymbol } from '/@/inject/symbol';
+import { StartupService } from '/@/inject/symbol';
 import { HummingbirdService } from '/@/services/hummingbird-service';
 import { WebviewService } from '/@/services/webview-service';
 import { ImageService } from '/@/services/image-service';
@@ -40,8 +40,8 @@ const module = new ContainerModule(options => {
   options.bind<RoutingService>(RoutingService).toSelf().inSingletonScope();
 
   // mark it as a startup service
-  options.bind(StartupSymbol).toService(DialogService);
-  options.bind(StartupSymbol).toService(WebviewService);
+  options.bind(StartupService).toService(DialogService);
+  options.bind(StartupService).toService(WebviewService);
 });
 
 export { module };
