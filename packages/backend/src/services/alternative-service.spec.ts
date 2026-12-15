@@ -238,9 +238,9 @@ describe('AlternativeService#getAlternativeReport', () => {
       {
         name: '1.21',
         canonical: 'sha256:tag123',
-        sizes: {
-          amd64: 512000,
-          arm64: 524000,
+        architectures: {
+          amd64: { size_bytes: 512000 },
+          arm64: { size_bytes: 524000 },
         },
       } as unknown as Tag,
     ];
@@ -335,9 +335,9 @@ describe('AlternativeService#getAlternativeReport', () => {
       {
         name: '1.21',
         canonical: 'sha256:tag123',
-        sizes: {
-          amd64: 512000,
-          arm64: 524000,
+        architectures: {
+          amd64: { size_bytes: 512000 },
+          arm64: { size_bytes: 524000 },
         },
       } as unknown as Tag,
     ];

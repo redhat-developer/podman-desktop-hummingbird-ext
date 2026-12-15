@@ -39,7 +39,7 @@ test('Expect that OptimisationReport displays RawReport when alternative is pres
         name: 'alt-image',
         latest_tag: '1.0.0',
       },
-      tags: [{ name: '1.0.0', sizes: { amd64: 50000000 } }],
+      tags: [{ name: '1.0.0', architectures: { amd64: { size_bytes: 50000000 } } }],
       vulnerabilities: {
         summary: { total: 5, critical: 0, high: 1, medium: 2, low: 2 },
       },

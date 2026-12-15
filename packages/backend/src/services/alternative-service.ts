@@ -265,7 +265,7 @@ export class AlternativeService extends Publisher<void> implements AsyncInit, Di
         },
         alternative: {
           vulnerabilities: altVulnerabilities,
-          size: tag.sizes[localImage.architecture] ?? NaN,
+          size: tag.architectures[localImage.architecture]?.size_bytes ?? NaN,
         },
       };
     } catch (err: unknown) {
