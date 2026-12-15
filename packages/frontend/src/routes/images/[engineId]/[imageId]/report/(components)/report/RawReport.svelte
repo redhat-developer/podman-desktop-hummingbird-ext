@@ -33,7 +33,7 @@ let cveReduction: { count: number; percent: number } | undefined = $derived.by((
   };
 });
 
-let altSize: number = $derived(tag?.sizes?.[image.inspect.Architecture] ?? 0);
+let altSize: number = $derived(tag?.architectures?.[image.inspect.Architecture]?.size_bytes ?? 0);
 let sizeReductionPercent: number = $derived.by(() => {
   if (!altSize || !image.inspect.Size) return 0;
   return 100 - (altSize / image.inspect.Size) * 100;
