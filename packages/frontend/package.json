@@ -44,7 +44,7 @@
     "svelte-fa": "^4.0.4",
     "svelte-markdown": "^0.4.1",
     "tailwindcss": "^4.3.5",
-    "vite": "^8.4.4",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2",
     "svelte-select": "^6.0.0"
   },
